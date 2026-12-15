@@ -317,7 +317,7 @@ local _defaults = {} ---@type table<string, boolean>
 -- * it's current value is a default value
 -- * it was last set by a script in $VIMRUNTIME
 ---@param option string
----@param value string|number|boolean
+---@param value string|number|boolean|function
 ---@return boolean was_set
 function M.set_default(option, value)
   local l = vim.api.nvim_get_option_value(option, { scope = "local" })

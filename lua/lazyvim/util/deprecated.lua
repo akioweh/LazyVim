@@ -30,7 +30,7 @@ M.moved = {
   ui = {
     statuscolumn = { "Snacks.statuscolumn" },
     bufremove = { "Snacks.bufdelete" },
-    foldexpr = { "LazyVim.treesitter.foldexpr", stacktrace = false },
+    foldexpr = { "vim.treesitter.foldexpr", stacktrace = false },
     fg = {
       "{ fg = Snacks.util.color(...) }",
       fn = function(...)
